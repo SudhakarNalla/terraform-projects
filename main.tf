@@ -14,7 +14,7 @@ provider "github" {
 }
 
 resource "github_repository" "first-repo" {
-  name        = "first-github-repo-rf"
+  name        = "second-github-repo-rf"
   description = "My first github repo using terraform"
 
   visibility = "public"
